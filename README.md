@@ -38,19 +38,6 @@ I enjoy turning ideas into practical solutions through technology. I'm intereste
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=piu3574&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piu3574&layout=compact&hide_border=true&theme=tokyonight" height="160" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=piu3574&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 ### ✨ Beyond the Code
 
 I enjoy exploring the creative side of technology too — from designing and brainstorming ideas to collaborating with people and bringing concepts to life.
