@@ -32,7 +32,7 @@ I enjoy turning ideas into practical solutions through technology. I'm intereste
 | [Pre-Delinquency](https://github.com/piu3574/pre_deliquency) | Identifying potential loan delinquency before it occurs. |
 | [PR Reviewer](https://github.com/piu3574/PR_Reviewer) | AI-powered tool to assist with reviewing code changes. |
 | [Sarthi](https://github.com/shreya-sa09/Sarthi) | A technology-driven project focused on solving real-world problems. |
-| [ChargeWise](https://github.com/shreya-sa09/ChargeWise) | A smart application focused on energy and charging-related solutions. |
+| [ChargeWise](https://github.com/piu3574/ChargeWise_) | A smart application focused on energy and charging-related solutions. |
 | [ClauseGuard](https://github.com/piu3574/ClauseGuard) | AI-powered policy and contract compliance system. |
 | [NamasteCare](https://github.com/piu3574/namastecare-app) | A healthcare application focused on accessible health management. |
 
